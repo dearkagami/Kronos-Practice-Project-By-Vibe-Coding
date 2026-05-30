@@ -35,7 +35,7 @@ Kronos/
 
 ```bash
 # 克隆仓库
-git clone https://github.com/shiyu-coder/Kronos.git
+git clone https://github.com/dearkagami/Kronos-Practice-Project-By-Vibe-Coding.git
 cd Kronos
 
 # 创建虚拟环境
